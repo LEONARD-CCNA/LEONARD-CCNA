@@ -37,6 +37,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
+| [LogSentry](https://github.com/LEONARD-CCNA/logsentry) | Finds brute force, port scans, web attacks and sudo abuse in Linux server logs, mapped to MITRE ATT&CK | Python |
 | [Kenyan food price forecasting](https://github.com/LEONARD-CCNA/ARTIFICIAL-INTELLIGENCE-ASSIGNMENT-3) | Ridge regression, random forest and LSTM written from scratch to forecast Nairobi food prices | Common Lisp |
 | [Hikers Home](https://github.com/LEONARD-CCNA/Hikers-tv-update-) | A custom launcher for my Android TV, built for the remote | Kotlin, Compose for TV |
 | [Customer support chatbot](https://github.com/LEONARD-CCNA/JAVASCRIPT) | Web chat that answers bookings, pricing and refund questions | Node.js, Express |
