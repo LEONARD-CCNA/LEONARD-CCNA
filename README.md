@@ -48,6 +48,16 @@
 | [Customer support chatbot](https://github.com/LEONARD-CCNA/JAVASCRIPT) | Web chat that answers bookings, pricing and refund questions | Node.js, Express |
 | [Portfolio site](https://github.com/LEONARD-CCNA/LEONARD-CCNA.github.io) | My hand-built portfolio, live at leonard-ccna.github.io | HTML, CSS, JavaScript |
 
+### 🌱 Earlier projects and coursework
+
+| Project | What it is | Stack |
+|---|---|---|
+| [ACILAH](https://github.com/LEONARD-CCNA/ACILAH) | Django web app for an SDG research and innovation programme | Python, Django |
+| [My first portfolio site](https://github.com/LEONARD-CCNA/MY-WEBSITE) | Data-analysis labs, dashboards and Cisco certificates | HTML, CSS, JavaScript |
+| [MySQL labs](https://github.com/LEONARD-CCNA/MYSQL-) | Joins, ordering and limiting, and a successful-movies case study | SQL |
+| [Data science labs](https://github.com/LEONARD-CCNA/Data-Science-projects) | Cisco Introduction to Data Science labs: pivot tables and charts | Spreadsheets |
+| [Git and GitHub assignment](https://github.com/LEONARD-CCNA/assignment-one) | KCA University assignment: committing and pushing from Git Bash | Git |
+
 ### 📈 GitHub stats
 
 <p>
