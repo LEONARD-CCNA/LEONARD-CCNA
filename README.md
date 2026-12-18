@@ -15,7 +15,7 @@
 - 🛠️ Google **IT Support** Professional Certificate · Cisco Networking Academy
 - 📊 Google **Data Analytics** coursework: ask, prepare, process and analyze data
 - 📱 I build and ship mobile and web apps alongside my studies
-- 🔭 Currently building a series of portfolio projects in IT support, networking, data and automation
+- 🔭 Building portfolio projects in IT support, networking, security and data
 - 💼 Open to IT support, data analyst and junior developer roles and internships
 
 ### 🧰 Tech I work with
@@ -33,15 +33,14 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
 </p>
 
-### 🚧 Project roadmap
+### 📌 Featured projects
 
-| # | Project | Area | Status |
-|---|---|---|---|
-| 1 | Portfolio site + profile README | Web | ✅ Done |
-| 2 | M-Pesa Statement Analyzer | Data | 🔜 Next |
-| 3 | Daraja (M-Pesa) Payments Starter | APIs | 🔜 |
-| 4 | Campus Network Lab (Packet Tracer) | Networking | 🔜 |
-| 5 | HelpDesk Lite ticketing system | IT Support | 🔜 |
+| Project | What it is | Stack |
+|---|---|---|
+| [Kenyan food price forecasting](https://github.com/LEONARD-CCNA/ARTIFICIAL-INTELLIGENCE-ASSIGNMENT-3) | Ridge regression, random forest and LSTM written from scratch to forecast Nairobi food prices | Common Lisp |
+| [Hikers Home](https://github.com/LEONARD-CCNA/Hikers-tv-update-) | A custom launcher for my Android TV, built for the remote | Kotlin, Compose for TV |
+| [Customer support chatbot](https://github.com/LEONARD-CCNA/JAVASCRIPT) | Web chat that answers bookings, pricing and refund questions | Node.js, Express |
+| [Portfolio site](https://github.com/LEONARD-CCNA/LEONARD-CCNA.github.io) | My hand-built portfolio, live at leonard-ccna.github.io | HTML, CSS, JavaScript |
 
 ### 📈 GitHub stats
 
