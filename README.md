@@ -40,6 +40,7 @@
 | [LogSentry](https://github.com/LEONARD-CCNA/logsentry) | Finds brute force, port scans, web attacks and sudo abuse in Linux server logs, mapped to MITRE ATT&CK | Python |
 | [lan-inventory](https://github.com/LEONARD-CCNA/lan-inventory) | Lists the devices on a network and their risky services, and tracks what changes between scans | Python, asyncio |
 | [ios-config-toolkit](https://github.com/LEONARD-CCNA/ios-config-toolkit) | Builds hardened Cisco router and switch configs from one YAML file and audits existing ones | Python, Jinja2, Cisco IOS |
+| [endpoint-health](https://github.com/LEONARD-CCNA/endpoint-health) | Checks Windows and Linux machines' health and security and combines them into one office report | Python, PowerShell |
 | [Kenyan food price forecasting](https://github.com/LEONARD-CCNA/ARTIFICIAL-INTELLIGENCE-ASSIGNMENT-3) | Ridge regression, random forest and LSTM written from scratch to forecast Nairobi food prices | Common Lisp |
 | [Hikers Home](https://github.com/LEONARD-CCNA/Hikers-tv-update-) | A custom launcher for my Android TV, built for the remote | Kotlin, Compose for TV |
 | [Customer support chatbot](https://github.com/LEONARD-CCNA/JAVASCRIPT) | Web chat that answers bookings, pricing and refund questions | Node.js, Express |
