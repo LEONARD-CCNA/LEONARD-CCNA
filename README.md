@@ -44,6 +44,7 @@
 | [onboard-offboard](https://github.com/LEONARD-CCNA/onboard-offboard) | Creates, changes and removes staff accounts from the HR staff list, on Linux or Active Directory | Python, PowerShell |
 | [snapback](https://github.com/LEONARD-CCNA/snapback) | Encrypted, deduplicated backups with checked restores and a retention policy | Python |
 | [hardaudit](https://github.com/LEONARD-CCNA/hardaudit) | Linux hardening audit with file-and-line evidence and a reviewed fix script | Python, Bash |
+| [HelpDesk](https://github.com/LEONARD-CCNA/helpdesk) | IT help desk for a small office, with service targets counted in working hours | Java, Servlets, MySQL |
 | [Kenyan food price forecasting](https://github.com/LEONARD-CCNA/ARTIFICIAL-INTELLIGENCE-ASSIGNMENT-3) | Ridge regression, random forest and LSTM written from scratch to forecast Nairobi food prices | Common Lisp |
 | [Hikers Home](https://github.com/LEONARD-CCNA/Hikers-tv-update-) | A custom launcher for my Android TV, built for the remote | Kotlin, Compose for TV |
 | [Customer support chatbot](https://github.com/LEONARD-CCNA/JAVASCRIPT) | Web chat that answers bookings, pricing and refund questions | Node.js, Express |
