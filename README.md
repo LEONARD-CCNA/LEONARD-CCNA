@@ -47,6 +47,7 @@
 | [hardaudit](https://github.com/LEONARD-CCNA/hardaudit) | Linux hardening audit with file-and-line evidence and a reviewed fix script | Python, Bash |
 | [HelpDesk](https://github.com/LEONARD-CCNA/helpdesk) | IT help desk for a small office, with service targets counted in working hours | Java, Servlets, MySQL |
 | [upcheck](https://github.com/LEONARD-CCNA/upcheck) | Uptime monitoring with Slack, Discord and webhook alerts and a public status page | Node.js, MongoDB |
+| [mpesa-analyser](https://github.com/LEONARD-CCNA/mpesa-analyser) | Reads an M-Pesa statement PDF and shows where the money went: monthly cash flow, categories, charges, Fuliza | Python, pandas |
 | [Kenyan food price forecasting](https://github.com/LEONARD-CCNA/ARTIFICIAL-INTELLIGENCE-ASSIGNMENT-3) | Ridge regression, random forest and LSTM written from scratch to forecast Nairobi food prices | Common Lisp |
 | [Hikers Home](https://github.com/LEONARD-CCNA/Hikers-tv-update-) | A custom launcher for my Android TV, built for the remote | Kotlin, Compose for TV |
 | [Customer support chatbot](https://github.com/LEONARD-CCNA/JAVASCRIPT) | Web chat that answers bookings, pricing and refund questions | Node.js, Express |
