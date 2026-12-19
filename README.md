@@ -51,6 +51,8 @@
 | [kenya-fuel-tracker](https://github.com/LEONARD-CCNA/kenya-fuel-tracker) | Collects pump prices for every Kenyan town and the consumer price index on a schedule, checks them and publishes a [dashboard](https://leonard-ccna.github.io/kenya-fuel-tracker/) | Python, GitHub Actions |
 | [daraja-starter](https://github.com/LEONARD-CCNA/daraja-starter) | Takes M-Pesa payments through Daraja STK Push: callbacks checked before they count, lost callbacks reconciled | TypeScript, Node.js, SQLite |
 | [deadline-tracker](https://github.com/LEONARD-CCNA/deadline-tracker) | Android app that shows students what's due first, warns of busy weeks and sends reminders | Kotlin, Jetpack Compose, Room |
+| [duka-pos](https://github.com/LEONARD-CCNA/duka-pos) | Point of sale for a small shop: cash and M-Pesa payments, VAT, stock, refunds and an end-of-day report | C#, ASP.NET Core, SQLite |
+| [lan-chat](https://github.com/LEONARD-CCNA/lan-chat) | Chat rooms and private messages for an office network, with a TCP server and automatic server discovery | Java, sockets |
 | [Kenyan food price forecasting](https://github.com/LEONARD-CCNA/ARTIFICIAL-INTELLIGENCE-ASSIGNMENT-3) | Ridge regression, random forest and LSTM written from scratch to forecast Nairobi food prices | Common Lisp |
 | [Hikers Home](https://github.com/LEONARD-CCNA/Hikers-tv-update-) | A custom launcher for my Android TV, built for the remote | Kotlin, Compose for TV |
 | [Customer support chatbot](https://github.com/LEONARD-CCNA/JAVASCRIPT) | Web chat that answers bookings, pricing and refund questions | Node.js, Express |
