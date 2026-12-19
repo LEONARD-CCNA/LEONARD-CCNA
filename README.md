@@ -28,6 +28,7 @@
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
   <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
@@ -45,6 +46,7 @@
 | [snapback](https://github.com/LEONARD-CCNA/snapback) | Encrypted, deduplicated backups with checked restores and a retention policy | Python |
 | [hardaudit](https://github.com/LEONARD-CCNA/hardaudit) | Linux hardening audit with file-and-line evidence and a reviewed fix script | Python, Bash |
 | [HelpDesk](https://github.com/LEONARD-CCNA/helpdesk) | IT help desk for a small office, with service targets counted in working hours | Java, Servlets, MySQL |
+| [upcheck](https://github.com/LEONARD-CCNA/upcheck) | Uptime monitoring with Slack, Discord and webhook alerts and a public status page | Node.js, MongoDB |
 | [Kenyan food price forecasting](https://github.com/LEONARD-CCNA/ARTIFICIAL-INTELLIGENCE-ASSIGNMENT-3) | Ridge regression, random forest and LSTM written from scratch to forecast Nairobi food prices | Common Lisp |
 | [Hikers Home](https://github.com/LEONARD-CCNA/Hikers-tv-update-) | A custom launcher for my Android TV, built for the remote | Kotlin, Compose for TV |
 | [Customer support chatbot](https://github.com/LEONARD-CCNA/JAVASCRIPT) | Web chat that answers bookings, pricing and refund questions | Node.js, Express |
