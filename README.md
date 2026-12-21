@@ -39,39 +39,19 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| [LogSentry](https://github.com/LEONARD-CCNA/logsentry) | Finds brute force, port scans, web attacks and sudo abuse in Linux server logs, mapped to MITRE ATT&CK | Python |
-| [lan-inventory](https://github.com/LEONARD-CCNA/lan-inventory) | Lists the devices on a network and their risky services, and tracks what changes between scans | Python, asyncio |
-| [ios-config-toolkit](https://github.com/LEONARD-CCNA/ios-config-toolkit) | Builds hardened Cisco router and switch configs from one YAML file and audits existing ones | Python, Jinja2, Cisco IOS |
-| [endpoint-health](https://github.com/LEONARD-CCNA/endpoint-health) | Checks Windows and Linux machines' health and security and combines them into one office report | Python, PowerShell |
-| [onboard-offboard](https://github.com/LEONARD-CCNA/onboard-offboard) | Creates, changes and removes staff accounts from the HR staff list, on Linux or Active Directory | Python, PowerShell |
-| [snapback](https://github.com/LEONARD-CCNA/snapback) | Encrypted, deduplicated backups with checked restores and a retention policy | Python |
-| [hardaudit](https://github.com/LEONARD-CCNA/hardaudit) | Linux hardening audit with file-and-line evidence and a reviewed fix script | Python, Bash |
+| [duka-pos](https://github.com/LEONARD-CCNA/duka-pos) | Point of sale for a small shop: cash and M-Pesa payments, VAT, stock, refunds and an end-of-day report | C#, ASP.NET Core, SQLite |
 | [HelpDesk](https://github.com/LEONARD-CCNA/helpdesk) | IT help desk for a small office, with service targets counted in working hours | Java, Servlets, MySQL |
-| [upcheck](https://github.com/LEONARD-CCNA/upcheck) | Uptime monitoring with Slack, Discord and webhook alerts and a public status page | Node.js, MongoDB |
-| [mpesa-analyser](https://github.com/LEONARD-CCNA/mpesa-analyser) | Reads an M-Pesa statement PDF and shows where the money went: monthly cash flow, categories, charges, Fuliza | Python, pandas |
-| [kenya-fuel-tracker](https://github.com/LEONARD-CCNA/kenya-fuel-tracker) | Collects pump prices for every Kenyan town and the consumer price index on a schedule, checks them and publishes a [dashboard](https://leonard-ccna.github.io/kenya-fuel-tracker/) | Python, GitHub Actions |
 | [daraja-starter](https://github.com/LEONARD-CCNA/daraja-starter) | Takes M-Pesa payments through Daraja STK Push: callbacks checked before they count, lost callbacks reconciled | TypeScript, Node.js, SQLite |
 | [deadline-tracker](https://github.com/LEONARD-CCNA/deadline-tracker) | Android app that shows students what's due first, warns of busy weeks and sends reminders | Kotlin, Jetpack Compose, Room |
-| [duka-pos](https://github.com/LEONARD-CCNA/duka-pos) | Point of sale for a small shop: cash and M-Pesa payments, VAT, stock, refunds and an end-of-day report | C#, ASP.NET Core, SQLite |
-| [lan-chat](https://github.com/LEONARD-CCNA/lan-chat) | Chat rooms and private messages for an office network, with a TCP server and automatic server discovery | Java, sockets |
-| [Kenyan food price forecasting](https://github.com/LEONARD-CCNA/ARTIFICIAL-INTELLIGENCE-ASSIGNMENT-3) | Ridge regression, random forest and LSTM written from scratch to forecast Nairobi food prices | Common Lisp |
-| [Hikers Home](https://github.com/LEONARD-CCNA/Hikers-tv-update-) | A custom launcher for my Android TV, built for the remote | Kotlin, Compose for TV |
-| [Customer support chatbot](https://github.com/LEONARD-CCNA/JAVASCRIPT) | Web chat that answers bookings, pricing and refund questions | Node.js, Express |
-| [Portfolio site](https://github.com/LEONARD-CCNA/LEONARD-CCNA.github.io) | My hand-built portfolio, live at leonard-ccna.github.io | HTML, CSS, JavaScript |
+| [mpesa-analyser](https://github.com/LEONARD-CCNA/mpesa-analyser) | Reads an M-Pesa statement PDF and shows where the money went: monthly cash flow, categories, charges, Fuliza | Python, pandas |
+| [kenya-fuel-tracker](https://github.com/LEONARD-CCNA/kenya-fuel-tracker) | Collects pump prices for every Kenyan town and the consumer price index on a schedule, checks them and publishes a [dashboard](https://leonard-ccna.github.io/kenya-fuel-tracker/) | Python, GitHub Actions |
+| [lan-inventory](https://github.com/LEONARD-CCNA/lan-inventory) | Lists the devices on a network and their risky services, and tracks what changes between scans | Python, asyncio |
+| [ios-config-toolkit](https://github.com/LEONARD-CCNA/ios-config-toolkit) | Builds hardened Cisco router and switch configs from one YAML file and audits existing ones | Python, Jinja2, Cisco IOS |
+
+**More projects:** [LogSentry](https://github.com/LEONARD-CCNA/logsentry) · [endpoint-health](https://github.com/LEONARD-CCNA/endpoint-health) · [onboard-offboard](https://github.com/LEONARD-CCNA/onboard-offboard) · [snapback](https://github.com/LEONARD-CCNA/snapback) · [hardaudit](https://github.com/LEONARD-CCNA/hardaudit) · [upcheck](https://github.com/LEONARD-CCNA/upcheck) · [lan-chat](https://github.com/LEONARD-CCNA/lan-chat) · [Kenyan food price forecasting (group project)](https://github.com/LEONARD-CCNA/ARTIFICIAL-INTELLIGENCE-ASSIGNMENT-3) · [Hikers Home](https://github.com/LEONARD-CCNA/Hikers-tv-update-) · [Customer support chatbot](https://github.com/LEONARD-CCNA/JAVASCRIPT) · [Portfolio site](https://github.com/LEONARD-CCNA/LEONARD-CCNA.github.io)
+
+Write-ups for all of these are on [my portfolio](https://leonard-ccna.github.io).
 
 ### 🌱 Earlier projects and coursework
 
-| Project | What it is | Stack |
-|---|---|---|
-| [ACILAH](https://github.com/LEONARD-CCNA/ACILAH) | Django web app for an SDG research and innovation programme | Python, Django |
-| [My first portfolio site](https://github.com/LEONARD-CCNA/MY-WEBSITE) | Data-analysis labs, dashboards and Cisco certificates | HTML, CSS, JavaScript |
-| [MySQL labs](https://github.com/LEONARD-CCNA/MYSQL-) | Joins, ordering and limiting, and a successful-movies case study | SQL |
-| [Data science labs](https://github.com/LEONARD-CCNA/Data-Science-projects) | Cisco Introduction to Data Science labs: pivot tables and charts | Spreadsheets |
-| [Git and GitHub assignment](https://github.com/LEONARD-CCNA/assignment-one) | KCA University assignment: committing and pushing from Git Bash | Git |
-
-### 📈 GitHub stats
-
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=LEONARD-CCNA&show_icons=true&theme=github_dark&hide_border=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LEONARD-CCNA&layout=compact&theme=github_dark&hide_border=true" />
-</p>
+[ACILAH](https://github.com/LEONARD-CCNA/ACILAH) · [My first portfolio site](https://github.com/LEONARD-CCNA/MY-WEBSITE) · [MySQL labs](https://github.com/LEONARD-CCNA/MYSQL-) · [Data science labs](https://github.com/LEONARD-CCNA/Data-Science-projects) · [Git and GitHub assignment](https://github.com/LEONARD-CCNA/assignment-one)
