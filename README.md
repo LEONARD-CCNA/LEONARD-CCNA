@@ -11,7 +11,7 @@
 
 ### 🧑‍💻 About me
 
-- 🎓 BSc Software Development @ **KCA University** (graduating Dec 2026)
+- 🎓 BSc Software Development @ **KCA University** (continuing student)
 - 🛠️ Google **IT Support** Professional Certificate · Cisco Networking Academy
 - 📊 Google **Data Analytics** coursework: ask, prepare, process and analyze data
 - 📱 I build and ship mobile and web apps alongside my studies
